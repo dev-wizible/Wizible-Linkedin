@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "LinkedIn Profile Sidebar",
+    "description": "The name of the extension"
+  },
+  "appDescription": {
+    "message": "Extract and display LinkedIn profile data in a convenient sidebar",
+    "description": "Description of the extension"
+  },
+  "toggleSidebar": {
+    "message": "Toggle LinkedIn profile sidebar",
+    "description": "Description for the keyboard shortcut"
+  }
+}

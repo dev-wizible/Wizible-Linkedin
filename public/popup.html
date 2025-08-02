@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkedIn Profile Sidebar</title>
+    <style>
+      body {
+        width: 300px;
+        padding: 16px;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        margin: 0;
+      }
+      .header {
+        text-align: center;
+        margin-bottom: 16px;
+      }
+      .header h1 {
+        font-size: 18px;
+        margin: 0 0 8px 0;
+        color: #0a66c2;
+      }
+      .header p {
+        font-size: 14px;
+        margin: 0;
+        color: #666;
+      }
+      .instructions {
+        background: #f8f9fa;
+        border-radius: 8px;
+        padding: 12px;
+        margin-bottom: 16px;
+      }
+      .instructions h3 {
+        font-size: 14px;
+        margin: 0 0 8px 0;
+        color: #333;
+      }
+      .instructions ul {
+        margin: 0;
+        padding-left: 16px;
+        font-size: 13px;
+        color: #666;
+      }
+      .instructions li {
+        margin-bottom: 4px;
+      }
+      .status {
+        text-align: center;
+        padding: 12px;
+        border-radius: 8px;
+        font-size: 13px;
+        margin-bottom: 16px;
+      }
+      .status.active {
+        background: #d4edda;
+        color: #155724;
+        border: 1px solid #c3e6cb;
+      }
+      .status.inactive {
+        background: #f8d7da;
+        color: #721c24;
+        border: 1px solid #f5c6cb;
+      }
+      .shortcut {
+        background: #e9ecef;
+        border-radius: 4px;
+        padding: 2px 6px;
+        font-family: monospace;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>LinkedIn Profile Sidebar</h1>
+      <p>Extract and view LinkedIn profile data</p>
+    </div>
+
+    <div id="status" class="status">
+      <div>Checking if you're on a LinkedIn profile page...</div>
+    </div>
+
+    <div class="instructions">
+      <h3>How to use:</h3>
+      <ul>
+        <li>Go to any LinkedIn profile page</li>
+        <li>Click the floating button or press <span class="shortcut">Alt+Shift+L</span></li>
+        <li>View extracted profile information in the sidebar</li>
+      </ul>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
